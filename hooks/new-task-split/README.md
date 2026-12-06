@@ -109,9 +109,10 @@ The Haiku backend needs the `anthropic` package: `uv venv .venv && uv pip instal
 ## Packaged plugin (2026-10-24)
 
 The installable version of this hook, which uses the local int8 model and makes no API calls, is
-[danielrosehill/New-Task-Split](https://github.com/danielrosehill/New-Task-Split).
+part of [danielrosehill/Flow-Control](https://github.com/danielrosehill/Flow-Control) (the
+`task-split-*` skills; it was the separate New-Task-Split plugin until 2026-12-06).
 
-- **Setup:** `/plugin install new-task-split@danielrosehill`, then `ntsctl install --shadow`.
+- **Setup:** `/plugin install flow-control@danielrosehill`, then `ntsctl install --shadow` (skill `flow-control:task-split-install`).
 - **On and off:** `ntsctl enable [--split|--shadow]` and `ntsctl disable`.
 - **Update the model:** `ntsctl update-model`.
 - **Remove:** `ntsctl uninstall`.

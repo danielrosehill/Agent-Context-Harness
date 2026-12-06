@@ -119,5 +119,5 @@
     "modal_weights": "deleted 2026-10-24 (66 files, 14.38 GB)"
   },
   "dataset_v0_2_commit": "d800fd9",
-  "plugin": "https://github.com/danielrosehill/New-Task-Split (marketplace danielrosehill, new-task-split)"
+  "plugin": "https://github.com/danielrosehill/Flow-Control (marketplace danielrosehill, flow-control; task-split-* skills; was New-Task-Split until 2026-12-06)"
 }

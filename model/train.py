@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fine-tune a small encoder as a cross-encoder: (message, recent context) -> continue | new_task.
 
-Ladder knobs (custom-model-planning:run-training-job): --train-rows, --eval-rows, --epochs, --lr.
+Ladder knobs (ai-model-development:run-training-job): --train-rows, --eval-rows, --epochs, --lr.
 Data: a directory with {train,validation,test}.jsonl in the dataset's row format (uploaded with
 the job). Outputs go to $OUT: result.json, the best checkpoint in model/, predictions.
 
